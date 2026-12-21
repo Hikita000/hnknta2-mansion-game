@@ -1,5 +1,4 @@
 import {Canvas, useFrame, useThree} from '@react-three/fiber';
-import {Bloom, EffectComposer} from '@react-three/postprocessing';
 import {
   CapsuleCollider,
   Physics,
@@ -1687,7 +1686,6 @@ export function Game({
   onPlayerDefeated: () => void;
 }) {
   const containerRef = useRef<HTMLDivElement>(null);
-  // Preserve native useInput(containerRef, {enabled: true, externalInputRef}) so keyboard always stays bound
   const inputRef = useInput(containerRef, {enabled: true, externalInputRef});
   const [webGlAvailable, setWebGlAvailable] = useState(canCreateWebGLContext);
   const isPageVisible = usePageVisibility();
@@ -1800,15 +1798,6 @@ export function Game({
                   onPlayerDefeated={onPlayerDefeated}
                 />
               </Physics>
-
-              <EffectComposer multisampling={4}>
-                <Bloom
-                  luminanceThreshold={1.1}
-                  luminanceSmoothing={0.85}
-                  intensity={0.45}
-                  mipmapBlur
-                />
-              </EffectComposer>
             </Suspense>
           </Canvas>
         </CanvasErrorBoundary>
