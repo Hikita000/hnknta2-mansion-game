@@ -1,0 +1,86 @@
+{
+  "schema": [
+    {
+      "name": "playerBaseHp",
+      "type": "number",
+      "label": "Player Starting HP",
+      "default": 100,
+      "min": 60,
+      "max": 200,
+      "step": 10
+    },
+    {
+      "name": "bossBaseHp",
+      "type": "number",
+      "label": "Caretaker Level 1 HP",
+      "default": 200,
+      "min": 100,
+      "max": 400,
+      "step": 20
+    },
+    {
+      "name": "bossHpPerLevel",
+      "type": "number",
+      "label": "Caretaker HP Gain / Level",
+      "default": 65,
+      "min": 20,
+      "max": 120,
+      "step": 5
+    },
+    {
+      "name": "pistolBodyDamage",
+      "type": "number",
+      "label": "Pistol Body Damage",
+      "default": 10,
+      "min": 5,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "name": "pistolHeadDamage",
+      "type": "number",
+      "label": "Pistol Headshot Damage",
+      "default": 30,
+      "min": 15,
+      "max": 60,
+      "step": 5
+    },
+    {
+      "name": "maxReserveAmmo",
+      "type": "number",
+      "label": "Max Collectible Reserve Ammo",
+      "default": 60,
+      "min": 30,
+      "max": 120,
+      "step": 10
+    },
+    {
+      "name": "playerMoveSpeed",
+      "type": "number",
+      "label": "Player Move Speed",
+      "default": 6.4,
+      "min": 4.0,
+      "max": 10.0,
+      "step": 0.2
+    },
+    {
+      "name": "bossBaseSpeed",
+      "type": "number",
+      "label": "Caretaker Base Speed",
+      "default": 3.1,
+      "min": 1.5,
+      "max": 6.0,
+      "step": 0.1
+    }
+  ],
+  "values": {
+    "playerBaseHp": 100,
+    "bossBaseHp": 200,
+    "bossHpPerLevel": 65,
+    "pistolBodyDamage": 10,
+    "pistolHeadDamage": 30,
+    "maxReserveAmmo": 60,
+    "playerMoveSpeed": 6.4,
+    "bossBaseSpeed": 3.1
+  }
+}
